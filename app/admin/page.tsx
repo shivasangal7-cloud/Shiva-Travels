@@ -1,0 +1,5 @@
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+export default function AdminInfo(){
+ return <><Header/><main className="container"><section className="form-wrap"><div className="eyebrow" style={{color:"#b47a27"}}>Business management</div><h1 style={{color:"#173f35"}}>Admin dashboard setup</h1><p className="muted">The customer-facing enquiry flow is included. Bookings are handled manually by phone after your team checks availability and agrees the final quote with the customer. No online payment is collected. Before enabling a live admin dashboard, configure Supabase authentication, create an admin user and apply the database security policies in <code>supabase/schema.sql</code>.</p><div className="notice">For safety, this starter does not expose a public admin login or service-role key. Add the authenticated admin module before production launch.</div><p><b>Included database entities:</b> enquiries, packages, hotels, room inventory and bookings. See the SQL schema and launch checklist in the project.</p><a className="btn" href="/">Back to website</a></section></main><Footer/></>;
+}
