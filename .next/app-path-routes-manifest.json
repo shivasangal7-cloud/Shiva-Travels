@@ -1,8 +1,0 @@
-{
-  "/_global-error/page": "/_global-error",
-  "/_not-found/page": "/_not-found",
-  "/admin/page": "/admin",
-  "/api/enquiries/route": "/api/enquiries",
-  "/book/page": "/book",
-  "/page": "/"
-}
