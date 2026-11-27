@@ -21,7 +21,7 @@ function BookPageContent() {
  {selected&&<div className="notice">Selected package: <b>{selected.name}</b> · {selected.price_per_person} per person</div>}
  <div className="notice">Prefer speaking directly? <a style={{fontWeight:800,textDecoration:"underline"}} href={`tel:${process.env.NEXT_PUBLIC_PHONE_NUMBER || "+919805631357"}`}>Call Shiva Travels</a>. No online payment is required.</div><form onSubmit={submit}><div className="form-grid">
   <label className="field">Full name<input required name="name" value={form.name} onChange={update} placeholder="Your name"/></label>
-  <label className="field">Email<input type="email" required name="email" value={form.email} onChange={update} placeholder="you@example.com"/></label>
+  <label className="field">Email ID<input type="email" required name="email" value={form.email} onChange={update} placeholder="you@example.com"/></label>
   <label className="field">Mobile number<input required name="phone" value={form.phone} onChange={update} placeholder="+91"/></label>
   <label className="field">Destination<select name="destination" value={form.destination||selected?.destination||""} onChange={update}><option value="">Choose destination</option>{["Manali","Shimla","Dharamshala","Dalhousie","Spiti Valley","Kinnaur","Bir Billing","Custom / multiple places"].map(x=><option key={x}>{x}</option>)}</select></label>
   <label className="field">Travel date<input type="date" required name="travel_date" min={new Date().toISOString().slice(0,10)} value={form.travel_date} onChange={update}/></label>
