@@ -1,7 +1,6 @@
-<<<<<<< HEAD
 # Shiva Travels — Himachal travel booking starter
 
-A Next.js 14 + TypeScript starter for a Himachal Pradesh travel agency. It includes a responsive customer website, package catalogue, trip enquiry form, API validation, Supabase schema and an admin setup placeholder.
+A Next.js + TypeScript starter for a Himachal Pradesh tours and travel website. It includes a responsive customer website, package catalogue, trip enquiry form, API validation, Supabase schema and an admin setup placeholder.
 
 ## Important production note
 
@@ -66,7 +65,3 @@ Without Supabase credentials, the public pages load, but the enquiry form will r
 - `components/` — shared header/footer
 - `lib/` — data and Supabase client
 - `supabase/schema.sql` — starter database schema
-=======
-# Shiva-Travels
-This is Tours and Travel website
->>>>>>> 3c674e575c9588c5331c7a44a7941f3c472fec0c
