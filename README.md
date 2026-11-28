@@ -65,3 +65,5 @@ Without Supabase credentials, the public pages load, but the enquiry form will r
 - `components/` — shared header/footer
 - `lib/` — data and Supabase client
 - `supabase/schema.sql` — starter database schema
+
+This is Tours and Travel website.
